@@ -7,7 +7,6 @@ Project CodeKN has 2 main goals:
 On this page, you can find recordings of my coding sessions as well as related video tutorials.
 
 ## KN Project: Go back-end / Kubernetes Deployment / Project structure / Go Crawler OR How to start a Go project
+[Details](https://github.com/CoderVlogger/codekn/wiki/KN-Project:-Go-back-end---Kubernetes-Deployment---Project-structure---Go-Crawler-OR-How-to-start-a-Go-project) | [YouTube](https://youtu.be/YgFDL4x-2pA)
 
 This is an introduction video to CodeKN project with information about project structure and Go back-end.
-
-[Details](https://github.com/CoderVlogger/codekn/wiki/KN-Project:-Go-back-end---Kubernetes-Deployment---Project-structure---Go-Crawler-OR-How-to-start-a-Go-project) | [YouTube](https://youtu.be/YgFDL4x-2pA)
