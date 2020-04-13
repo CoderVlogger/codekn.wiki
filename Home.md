@@ -1,1 +1,13 @@
-Welcome to the codekn wiki!
+This [CodeKN.com](http://www.codekn.com)'s Wiki page includes all learning resources including related articles and video tutorials.
+
+Project CodeKN has 2 main goals:
+1) Build a website for developers
+2) Show the process of building of sample project for beginners
+
+On this page, you can find recordings of my coding sessions as well as related video tutorials.
+
+## KN Project: Go back-end / Kubernetes Deployment / Project structure / Go Crawler OR How to start a Go project
+
+This is an introduction video to CodeKN project with information about project structure and Go back-end.
+
+[Details](https://github.com/CoderVlogger/codekn/wiki/KN-Project:-Go-back-end---Kubernetes-Deployment---Project-structure---Go-Crawler-OR-How-to-start-a-Go-project) | [YouTube](https://youtu.be/YgFDL4x-2pA)
