@@ -1,5 +1,3 @@
-# KN Project: Go back-end / Kubernetes Deployment / Project structure / Go Crawler
-
 In this video, I explain the latest updates on the KN project. It includes the following topics:
 - Project Goal
 - Project structure and design
