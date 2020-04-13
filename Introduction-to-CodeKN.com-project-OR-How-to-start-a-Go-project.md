@@ -7,4 +7,8 @@ In this video, I explain the latest updates on the KN project. It includes the f
 - DigitalOcean Kubernetes cluster
 - DigitalOcean Database cluster
 
-YouTube Video: https://www.youtube.com/embed/YgFDL4x-2pA
+This video can be useful for beginners looking for how to start an example project for beginners.
+
+YouTube Video:
+
+[![How to start a Go project](http://img.youtube.com/vi/YgFDL4x/0.jpg)](http://www.youtube.com/watch?v=YgFDL4x "How to start a Go project")
